@@ -1,0 +1,12 @@
+
+{
+  "name": "Medicine Reminder System",
+  "short_name": "MediReminder",
+  "description": "Never miss your medicine again.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0077cc",
+  "orientation": "portrait"
+}
